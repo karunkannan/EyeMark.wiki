@@ -1,3 +1,5 @@
 Welcome to the EyeMark wiki!
 
-Under Construction
+[Installation](https://github.com/karunkannan/EyeMark/wiki/Installation)
+
+[Usage](https://github.com/karunkannan/EyeMark/wiki/Usage)
