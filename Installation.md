@@ -4,7 +4,7 @@
    intstaller.
 2. Follow installer, check option to `Add Python 3.6 to Path`.
 3. Disable the PATH length
-4. Download the [release](https://github.com/karunkannan/EyeMark/archive/v1.0.zip)
+4. Download the [release](https://github.com/karunkannan/EyeMark/archive/v1.1.zip)
 5. Open a command terminal and navigate to the EyeMark directory using the cd
    command.
 6. Once there, run `pip3 install -r req.txt` to ensure that you have all the needed
