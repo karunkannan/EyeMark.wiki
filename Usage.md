@@ -5,4 +5,3 @@
 
 ## Point Selection
 
-/Users/Karun/Desktop/Screen Shot 2018-06-10 at 12.37.45 PM.png
